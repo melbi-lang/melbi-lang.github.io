@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem "jekyll", "~> 4.4.1" # Pick a Jekyll version (static site generator)
 
 # gem "minima", "~> 2.5"  # A minimal Jekyll theme
-gem "just-the-docs", "0.10.1" # Jekyll theme (pinned version)
+gem "just-the-docs", "0.11.1" # Jekyll theme (pinned version)
 
 # gem "github-pages", "~> 232", group: :jekyll_plugins
 
